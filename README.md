@@ -1,15 +1,16 @@
-# X2D New Owner's Quick Guide
+# X2D Kurzanleitung für neue Besitzer (deutsch)
 
-> Preview fork with the German translation. Original: [Gwarez-BZH/x2d-quick-guide](https://github.com/Gwarez-BZH/x2d-quick-guide)
+Eine **kostenlose, dreiseitige Kurzreferenz zum Ausdrucken** für den Bambu Lab X2D: Materialien, Druckplatten, Druckablauf, Trocknen und Fehlerbehebung.
 
-A **free, three-page printable reference** for Bambu Lab X2D owners: materials, build plates, printing workflow, drying and troubleshooting.
+**[Deutsche Version online lesen](https://superbilk.github.io/x2d-quick-guide/de/)**  
+[English version](https://superbilk.github.io/x2d-quick-guide/) · Im Einstellungs-Panel des Guides lässt sich jederzeit zwischen English und Deutsch umschalten.
 
-**[Read the guide online](https://superbilk.github.io/x2d-quick-guide/)**  
-**[Download the standalone HTML](https://github.com/Gwarez-BZH/x2d-quick-guide/releases/latest)**  
-**[Deutsche Version online lesen](https://superbilk.github.io/x2d-quick-guide/de/)** (German translation, `de/index.html`)
+Zum Drucken die Seite im Browser öffnen und **Drucken / PDF** wählen, dann kommen drei A4-Seiten heraus. Die Datei `de/index.html` funktioniert auch offline.
 
-The downloaded HTML works offline. Open it in a browser and use **Print / Save PDF** to print the three A4 pages.
+## Herkunft
 
-**Version:** v2.65 · **License:** MIT · **Publisher:** Gwarez-BZH
+Der Guide stammt von **Gwarez-BZH**: [Gwarez-BZH/x2d-quick-guide](https://github.com/Gwarez-BZH/x2d-quick-guide). Dieser Fork ergänzt die deutsche Übersetzung (Stand v2.65) und einen Sprachumschalter.
 
-*Independent community guide; not affiliated with or endorsed by Bambu Lab. Product names and trademarks belong to their respective owners.*
+**Lizenz:** MIT
+
+*Unabhängiger Community-Guide; nicht mit Bambu Lab verbunden oder von Bambu Lab unterstützt. Produktnamen und Marken gehören ihren jeweiligen Inhabern.*
